@@ -1,7 +1,6 @@
 # Drugs Dataset
-
-## Description
 This dataset provides statistics on substance use across different states in the U.S. for various age groups.
+
 
 ## Columns
 
@@ -25,9 +24,6 @@ This dataset provides statistics on substance use across different states in the
 | `Totals.Marijuana.Used Past Year.18-25` | `integer` | Number of individuals aged 18-25 who used marijuana in the past year. |
 | `Totals.Marijuana.Used Past Year.26+` | `integer` | Number of individuals aged 26 and older who used marijuana in the past year. |
 
-## Removed Columns
-- All `Rates` columns (as they represent per 1,000 population statistics).
-- Any `Month` column (since `Year` is retained).
 
 ## Purpose
 This dataset helps monitor trends in substance use and support policymaking for public health interventions.
@@ -35,8 +31,6 @@ This dataset helps monitor trends in substance use and support policymaking for 
 
 
 # Heart Disease and Hospitals Dataset
-
-## Description
 This dataset contains patient records related to heart disease, including demographic details, biometric data, and hospital treatment information.
 
 ## Columns
@@ -57,9 +51,6 @@ This dataset contains patient records related to heart disease, including demogr
 | `treatment_date` | `string` | Date of treatment in timestamp format. |
 | `heart_disease` | `integer` | Indicator of heart disease presence (1 = Yes, 0 = No). |
 
-## Removed Columns
-- `first_name`
-- `last_name`
 
 ## Purpose
 This dataset is used for medical research, healthcare analytics, and hospital resource planning.
